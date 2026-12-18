@@ -4,14 +4,14 @@
 	import { fly } from 'svelte/transition';
 	import type { PageServerData } from './$types';
 	import { circOut } from 'svelte/easing';
-	import Image from '$lib/components/image.svelte';
+	import Image from '#lib/components/image.svelte';
 	import pLimit from 'p-limit';
-	import DownloadMenu from '$lib/components/modal/downloadMenu.svelte';
+	import DownloadMenu from '#lib/components/modal/downloadMenu.svelte';
 	import { setContext } from 'svelte';
-	import { downloadManager } from '$lib/utils/downloadManager';
-	import indexDb from '$lib/database/indexDb.svelte';
+	import { downloadManager } from '#lib/utils/downloadManager.ts';
+	import indexDb from '#lib/database/indexDb.svelte.ts';
 	import { page } from '$app/state';
-	import Container from '$lib/components/container.svelte';
+	import Container from '#lib/components/container.svelte';
 
 	interface Props {
 		data: PageServerData;
@@ -154,7 +154,12 @@
 <svelte:head>
 	<title>Instagram Downloader | Fast, Free, Anonymous - isave</title>
 
-	<script src="https://cdn.apitiny.net/scripts/v2.0/main.js" data-site-id="6ace413930bf87877845325a" data-test-mode="false" async></script>
+	<script
+		src="https://cdn.apitiny.net/scripts/v2.0/main.js"
+		data-site-id="6ace413930bf87877845325a"
+		data-test-mode="false"
+		async
+	></script>
 </svelte:head>
 
 <main class="grid h-full place-items-center">
@@ -203,12 +208,13 @@
 									stroke-linecap="round"
 									stroke-linejoin="round"
 									class="text-white"
-									><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle
+								>
+									<rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle
 										cx="8.5"
 										cy="8.5"
 										r="1.5"
-									></circle><polyline points="21 15 16 10 5 21"></polyline></svg
-								>
+									></circle><polyline points="21 15 16 10 5 21"></polyline>
+								</svg>
 							{:else}
 								<svg
 									viewBox="0 0 24 24"
@@ -220,7 +226,8 @@
 									stroke-linecap="round"
 									stroke-linejoin="round"
 									class="text-white"
-									><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line
+								>
+									<rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line
 										x1="7"
 										y1="2"
 										x2="7"
@@ -240,8 +247,8 @@
 										y1="7"
 										x2="22"
 										y2="7"
-									></line></svg
-								>
+									></line>
+								</svg>
 							{/if}
 						</span>
 					</button>
@@ -258,7 +265,7 @@
 					<button
 						type="button"
 						onclick={downloading ? null : download}
-						class="bg-primary-text rounded-lg px-4 py-2 text-sm text-white shadow-[0_8px_30px_rgb(0,0,0,0.12)] transition-all transition-discrete"
+						class="bg-primary-text rounded-lg px-4 py-2 text-sm text-white shadow-lg shadow-black/50 transition-all transition-discrete"
 					>
 						{#if downloading}
 							<div>
@@ -291,7 +298,7 @@
 						onclick={toggleDownloadMenu}
 						aria-label="download option"
 						type="button"
-						class="bg-primary-text rounded-lg px-4 py-2 text-white shadow-[0_8px_30px_rgb(0,0,0,0.12)]"
+						class="bg-primary-text rounded-lg px-4 py-2 text-white shadow-lg shadow-black/50"
 					>
 						<svg
 							viewBox="0 0 24 24"
@@ -302,12 +309,13 @@
 							fill="none"
 							stroke-linecap="round"
 							stroke-linejoin="round"
-							><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle
+						>
+							<circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle
 								cx="5"
 								cy="12"
 								r="1"
-							></circle></svg
-						>
+							></circle>
+						</svg>
 					</button>
 				</div>
 			{/if}

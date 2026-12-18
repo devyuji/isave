@@ -1,5 +1,5 @@
 import type { PageLoad } from '../$types';
-import indexDb from '$lib/database/indexDb.svelte';
+import indexDb from '#lib/database/indexDb.svelte.ts';
 
 export const csr = true;
 export const ssr = false;

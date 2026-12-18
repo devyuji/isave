@@ -3,13 +3,13 @@
 
 	import { fly } from 'svelte/transition';
 	import { circOut } from 'svelte/easing';
-	import Image from '$lib/components/image.svelte';
+	import Image from '#lib/components/image.svelte';
 	import pLimit from 'p-limit';
-	import DownloadMenu from '$lib/components/modal/downloadMenu.svelte';
+	import DownloadMenu from '#lib/components/modal/downloadMenu.svelte';
 	import { setContext } from 'svelte';
-	import { downloadManager } from '$lib/utils/downloadManager';
+	import { downloadManager } from '#lib/utils/downloadManager.ts';
 	import type { PageProps } from './$types';
-	import Container from '$lib/components/container.svelte';
+	import Container from '#lib/components/container.svelte';
 
 	let { data }: PageProps = $props();
 
@@ -139,12 +139,13 @@
 									stroke-linecap="round"
 									stroke-linejoin="round"
 									class="text-white"
-									><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle
+								>
+									<rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle
 										cx="8.5"
 										cy="8.5"
 										r="1.5"
-									></circle><polyline points="21 15 16 10 5 21"></polyline></svg
-								>
+									></circle><polyline points="21 15 16 10 5 21"></polyline>
+								</svg>
 							{:else}
 								<svg
 									viewBox="0 0 24 24"
@@ -156,7 +157,8 @@
 									stroke-linecap="round"
 									stroke-linejoin="round"
 									class="text-white"
-									><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line
+								>
+									<rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line
 										x1="7"
 										y1="2"
 										x2="7"
@@ -176,8 +178,8 @@
 										y1="7"
 										x2="22"
 										y2="7"
-									></line></svg
-								>
+									></line>
+								</svg>
 							{/if}
 						</span>
 					</button>
@@ -238,12 +240,13 @@
 							fill="none"
 							stroke-linecap="round"
 							stroke-linejoin="round"
-							><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle
+						>
+							<circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle
 								cx="5"
 								cy="12"
 								r="1"
-							></circle></svg
-						>
+							></circle>
+						</svg>
 					</button>
 				</div>
 			{/if}

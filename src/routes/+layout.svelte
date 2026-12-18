@@ -1,11 +1,11 @@
 <script lang="ts">
 	import '../app.css';
-	import Footer from '$lib/components/footer.svelte';
+	import Footer from '#lib/components/footer.svelte';
 	import { navigating, page } from '$app/state';
-	import Fullscreenloading from '$lib/components/modal/fullscreenloading.svelte';
-	import indexDb from '$lib/database/indexDb.svelte';
+	import Fullscreenloading from '#lib/components/modal/fullscreenloading.svelte';
+	import indexDb from '#lib/database/indexDb.svelte.ts';
 	import { onMount } from 'svelte';
-	import Navbar from '$lib/components/navbar.svelte';
+	import Navbar from '#lib/components/navbar.svelte';
 
 	let { children } = $props();
 

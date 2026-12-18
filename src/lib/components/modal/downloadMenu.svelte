@@ -5,8 +5,8 @@
 	import Backdrop from './backdrop.svelte';
 	import { getContext } from 'svelte';
 	import pLimit from 'p-limit';
-	import { downloadManager } from '$lib/utils/downloadManager';
-	import type { Post } from '$lib/types/post';
+	import { downloadManager } from '#lib/utils/downloadManager.ts';
+	import type { Post } from '#lib/types/post.ts';
 
 	interface Props {
 		onClose: () => void;

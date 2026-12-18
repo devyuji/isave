@@ -2,8 +2,8 @@ export const csr = true;
 export const ssr = false;
 
 import type { PageLoad } from '../$types';
-import indexDb from '$lib/database/indexDb.svelte';
-import { extractIDFromInstagramURL } from '$lib/utils/extractIdFromInstagramUrl';
+import indexDb from '#lib/database/indexDb.svelte.ts';
+import { extractIDFromInstagramURL } from '#lib/utils/extractIdFromInstagramUrl.ts';
 import { redirect } from '@sveltejs/kit';
 
 export const load: PageLoad = async ({ url }) => {

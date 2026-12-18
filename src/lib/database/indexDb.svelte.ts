@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { extractIDFromInstagramURL } from '$lib/utils/extractIdFromInstagramUrl';
+import { extractIDFromInstagramURL } from '#lib/utils/extractIdFromInstagramUrl.ts';
 import { openDB, type IDBPDatabase } from 'idb';
 
 export interface SavedToDB {

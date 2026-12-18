@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import Container from '$lib/components/container.svelte';
-	import Image from '$lib/components/image.svelte';
+	import Container from '#lib/components/container.svelte';
+	import Image from '#lib/components/image.svelte';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();

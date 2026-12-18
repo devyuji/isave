@@ -7,10 +7,10 @@
 		children: Snippet;
 	}
 
-	const { children,  class: classname = '', ...rest }: Props = $props();
+	const { children, class: classname = '', ...rest }: Props = $props();
 </script>
 
 <div class={twMerge(`md:w-200 w-full p-6 ${classname}`)} {...rest}>
-<!-- <div class={`md:w-${width} w-full p-6 ${classname}`} {...rest}> -->
+	<!-- <div class={`md:w-${width} w-full p-6 ${classname}`} {...rest}> -->
 	{@render children()}
 </div>

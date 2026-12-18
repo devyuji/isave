@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import Container from '$lib/components/container.svelte';
+	import Container from '#lib/components/container.svelte';
 	import { fly } from 'svelte/transition';
-	import indexDb from '$lib/database/indexDb.svelte';
+	import indexDb from '#lib/database/indexDb.svelte.ts';
 
 	let inputValues = $state({
 		url: ''
@@ -104,9 +104,10 @@
 								fill="none"
 								stroke-linecap="round"
 								stroke-linejoin="round"
-								><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"
-								></line></svg
 							>
+								<line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"
+								></line>
+							</svg>
 						</button>
 					{/if}
 				</div>
@@ -116,7 +117,8 @@
 						type="submit"
 						class="bg-primary-text text-primary disabled:bg-primary-text/60 rounded-lg px-4 py-2 disabled:cursor-no-drop"
 						disabled={!isValidUrl}
-						><svg
+					>
+						<svg
 							viewBox="0 0 24 24"
 							width="20"
 							height="20"
@@ -125,9 +127,9 @@
 							fill="none"
 							stroke-linecap="round"
 							stroke-linejoin="round"
-							><polyline points="10 9 15 4 20 9"></polyline><path d="M4 20h7a4 4 0 0 0 4-4V4"
-							></path></svg
 						>
+							<polyline points="10 9 15 4 20 9"></polyline><path d="M4 20h7a4 4 0 0 0 4-4V4"></path>
+						</svg>
 					</button>
 				</div>
 			</form>
