@@ -6,6 +6,8 @@
 	import indexDb from '#lib/database/indexDb.svelte.ts';
 	import { onMount } from 'svelte';
 	import Navbar from '#lib/components/navbar.svelte';
+	import { fb } from '#lib/firebase/index.ts';
+	import { initializeAnalytics } from 'firebase/analytics';
 
 	let { children } = $props();
 
@@ -23,6 +25,8 @@
 
 	onMount(() => {
 		indexDb.init().catch((err) => console.log(err));
+
+		initializeAnalytics(fb.app!);
 	});
 </script>
 

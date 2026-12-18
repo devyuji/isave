@@ -7,12 +7,12 @@ export const load: PageServerLoad = async ({ url, fetch }) => {
 	const instagramUrl = url.searchParams.get('url');
 
 	if (!instagramUrl) {
-		return error(400, 'invalid.url');
+		return error(400, 'Invalid URL');
 	}
 
 	if (PAUSE_API) {
 		console.log('api is pause by admin');
-		return error(400, 'API.paused');
+		return error(400, 'API Paused');
 	}
 
 	const config: RequestInit = {
@@ -29,14 +29,13 @@ export const load: PageServerLoad = async ({ url, fetch }) => {
 	const response = await fetch(apiUrl, config);
 
 	if (!response.ok) {
-		return error(500, 'server.error');
+		return error(500, 'Server error');
 	}
 
 	const data: Post = await response.json();
 
 	if (data.status !== 'ok') {
-		// throw new Error('status.failed');
-		return error(500, 'server.error');
+		return error(500, 'Server error');
 	}
 
 	return {

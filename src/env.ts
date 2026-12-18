@@ -11,5 +11,11 @@ export const variables = defineEnvVars({
 
 			return value === '1';
 		}
-	}
+	},
+	FIREBASE_APIKEY: { public: true },
+	FIREBASE_AUTHDOMAIN: { public: true },
+	FIREBASE_PROJECTID: { public: true },
+	FIREBASE_STORAGEBUCKET: { public: true },
+	FIREBASE_APPID: { public: true },
+	FIREBASE_MEASUREMENTID: { public: true }
 });

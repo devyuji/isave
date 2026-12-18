@@ -36,6 +36,7 @@
 		"vite": "^8.4.4"
 	},
 	"dependencies": {
+		"firebase": "^13.5.1",
 		"idb": "^8.0.4",
 		"p-limit": "^7.3.3",
 		"tailwind-merge": "^3.7.3"
